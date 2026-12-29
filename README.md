@@ -11,4 +11,4 @@ A Python webcam script that runs real-time OCR with OpenCV and Tesseract and sho
 Install `opencv-python`, `pytesseract`, and `numpy`, install Tesseract OCR (update `tesseract_cmd` if not on Windows default path), then run:
 
 ```bash
-python3 text_recognition.py
+python3 text_recognition_<version>.py
